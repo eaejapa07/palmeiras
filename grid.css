@@ -1,0 +1,215 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+  }
+  
+  .grid-container {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas:
+      "header header"
+      "menu main"
+      "footer footer";
+    gap: 10px;
+    padding: 10px;
+  }
+  
+  .header {
+    grid-area: header;
+    background-color: #006437;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 5px;
+  }
+  
+  .menu {
+    grid-area: menu;
+    background-color: #00a859;
+    padding: 20px;
+    border-radius: 5px;
+  }
+  
+  .menu ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .menu ul li {
+    margin: 10px 0;
+  }
+  
+  .menu ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .menu ul li a:hover {
+    text-decoration: underline;
+  }
+  
+  .main {
+    grid-area: main;
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+  }
+  
+  .main h2 {
+    color: #006437;
+  }
+  
+  .logo {
+    max-width: 200px;
+    display: block;
+    margin-top: 15px;
+  }
+  
+  .footer {
+    grid-area: footer;
+    background-color: #006437;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 5px;
+  }
+  
+  /* Responsividade */
+  @media (max-width: 768px) {
+    .grid-container {
+      grid-template-columns: 1fr;
+      grid-template-areas:
+        "header"
+        "main"
+        "footer";
+    }
+  
+    .menu {
+      display: none;
+    }
+  }
+  
+  .trofeu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f9f9f9;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+.trofeu img {
+  max-height: 80px;
+  margin-left: 15px;
+  border-radius: 5px;
+  background: white;
+  padding: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+@media (max-width: 600px) {
+  .trofeu {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .trofeu img {
+    margin-left: 0;
+    margin-top: 8px;
+    max-width: 100%;
+  }
+}
+
+.foto-elenco {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  margin-bottom: 20px;
+}
+
+.posicoes section {
+  margin-bottom: 20px;
+}
+
+.posicoes h3 {
+  color: #006437;
+  margin-bottom: 5px;
+}
+
+.posicoes ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.posicoes ul li {
+  margin-bottom: 5px;
+  padding-left: 15px;
+  position: relative;
+}
+
+.posicoes ul li::before {
+  content: "•";
+  color: #00a859;
+  position: absolute;
+  left: 0;
+}
+
+.main p em {
+  font-size: 0.9em;
+  color: #555;
+}
+
+/* Estilo do formulário de contato */
+.form-contato {
+  max-width: 500px;
+  margin: 30px auto; /* centraliza e dá espaçamento vertical */
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-contato label {
+  font-weight: bold;
+  color: #006437;
+}
+
+.form-contato input,
+.form-contato textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1em;
+  resize: vertical; /* permite redimensionar só vertical */
+  transition: border-color 0.3s ease;
+}
+
+.form-contato input:focus,
+.form-contato textarea:focus {
+  border-color: #00a859;
+  outline: none;
+}
+
+.form-contato button {
+  background-color: #006437;
+  color: white;
+  border: none;
+  padding: 12px;
+  font-size: 1.1em;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+.form-contato button:hover {
+  background-color: #009f4d;
+}
+
+.form-contato text {
+
+  color: #006437;
+}
+
